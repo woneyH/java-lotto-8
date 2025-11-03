@@ -19,7 +19,7 @@ public class Lotto {
   }
 
   public static Lotto generate(){
-    List<Integer> list = Randoms.pickUniqueNumbersInRange(1, 45, 6);
+    List<Integer> list = new ArrayList<>(Randoms.pickUniqueNumbersInRange(1, 45, 6));
     Collections.sort(list);
     return new Lotto(list);
   }
