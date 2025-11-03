@@ -30,6 +30,14 @@ public class LottoService {
 
   public void setChoiceNumbers(List<Integer> choiceNumbers){
     this.choiceNumbers = choiceNumbers;
+    initPrizeCount();
+    calculate();
+  }
+  private void initPrizeCount(){
+    prizeCount.clear();
+    for (String rank : PRIZES.keySet()) {
+      prizeCount.put(rank, 0);
+    }
   }
 
   public void calculate() {
